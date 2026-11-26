@@ -1,0 +1,65 @@
+{
+  "kinet": [
+    { "name": "Đỏ Đen", "hex": "#b71c1c", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kinet/kinet-red-desktop.webp" },
+    { "name": "Xám Xi Măng", "hex": "#37474f", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kinet/kinet-gray-desktop.webp" },
+    { "name": "Trắng Ngọc Trai", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kinet/kinet-white-desktop.webp" },
+    { "name": "Đen Bóng", "hex": "#000000", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kinet/kinet-black-desktop.webp" },
+    { "name": "Nâu Ánh Kim", "hex": "#6d4c41", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kinet/kinet-brown-desktop.webp" }
+  ],
+  "viper": [
+    { "name": "Đỏ Tươi", "hex": "#b71c1c", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/viper/viper-red-desktop.webp" },
+    { "name": "Xám", "hex": "#37474f", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/viper/viper-gray-desktop.webp" },
+    { "name": "Trắng Ngọc Trai", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/viper/viper-white-desktop.webp" },
+    { "name": "Đen Bóng", "hex": "#000000", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/viper/viper-black-desktop.webp" }
+  ],
+  "verox": [
+    { "name": "Xanh Oliu", "hex": "#6b7c3a", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/verox/verox-urban-green-desktop.webp" },
+    { "name": "Trắng Ngọc Trai", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/verox/verox-white-desktop.webp" },
+    { "name": "Xanh Rêu", "hex": "#3d5c3a", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/verox/verox-dark-green-desktop.webp" },
+    { "name": "Đen nhám", "hex": "#212121", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/verox/verox-black-desktop.webp" }
+  ],
+  "kyo": [
+    { "name": "Đỏ", "hex": "#b71c1c", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kyo/kyo-red-desktop.webp" },
+    { "name": "Xanh Oliu", "hex": "#6b7c3a", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kyo/kyo-urban-mint-desktop.webp" },
+    { "name": "Trắng Ngọc Trai", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kyo/kyo-white-desktop.webp" },
+    { "name": "Đen Bóng", "hex": "#000000", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kyo/kyo-black-desktop.webp" },
+    { "name": "Nâu Ánh Kim", "hex": "#6d4c41", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/kyo/kyo-brown-desktop.webp" }
+  ],
+  "feliz-ii": [
+    { "name": "Đỏ tươi", "hex": "#b71c1c", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/feliz-ii/feliz-ii-red-desktop.webp" },
+    { "name": "Xanh Oliu", "hex": "#6b7c3a", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/feliz-ii/feliz-ii-urban-mint-desktop.webp" },
+    { "name": "Trắng Ngọc Trai", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/feliz-ii/feliz-ii-white-desktop.webp" },
+    { "name": "Đen Bóng", "hex": "#000000", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/feliz-ii/feliz-ii-black-desktop.webp" }
+  ],
+  "evo-grand-ii": [
+    { "name": "Đỏ tươi", "hex": "#b71c1c", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-do-desktop.webp" },
+    { "name": "Xanh Rêu", "hex": "#3d5c3a", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-xanh-la-desktop.webp" },
+    { "name": "Trắng Ngọc Trai", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/evo-grand-ii/hinh-anh-vinfast-evo-grand-ii-mau-trang-desktop.webp" }
+  ],
+  "amio": [
+    { "name": "Đỏ tươi", "hex": "#b71c1c", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio/amio-red-desktop.webp" },
+    { "name": "Xanh Ngọc", "hex": "#26a69a", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio/amio-urban-mint-desktop.webp" },
+    { "name": "Trắng Ngọc Trai", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio/amio-white-desktop.webp" },
+    { "name": "Đen bóng", "hex": "#000000", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio/amio-black-desktop.webp" },
+    { "name": "Xám", "hex": "#37474f", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio/amio-gray-desktop.webp" }
+  ],
+  "amio-s": [
+    { "name": "Đỏ Tươi", "hex": "#b71c1c", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s/hinh-anh-VinFast-Amio-S-mau-do-desktop.webp" },
+    { "name": "Trắng Ngọc Trai", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s/hinh-anh-VinFast-Amio-S-mau-trang-desktop.webp" },
+    { "name": "Xanh Ngọc", "hex": "#26a69a", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s/hinh-anh-VinFast-Amio-S-mau-xanh-urbant-desktop.webp" },
+    { "name": "Đen bóng", "hex": "#000000", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s/hinh-anh-VinFast-Amio-S-mau-den-desktop.webp" },
+    { "name": "Xám Xi Măng", "hex": "#37474f", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s/hinh-anh-VinFast-Amio-S-mau-xam-desktop.webp" }
+  ],
+  "amio-s2": [
+    { "name": "Đỏ Tươi", "hex": "#b71c1c", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s2/amio-s2-red-desktop.webp" },
+    { "name": "Xanh Ngọc", "hex": "#26a69a", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s2/amio-s2-urban-mint-desktop.webp" },
+    { "name": "Trắng Đen", "hex": "#f5f5f5", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s2/amio-s2-white-desktop.webp" },
+    { "name": "Đen bóng", "hex": "#000000", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s2/amio-s2-black-desktop.webp" },
+    { "name": "Trắng Tím", "hex": "#ad1457", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/amio-s2/amio-s2-pink-desktop.webp" }
+  ],
+  "flazz-max": [
+    { "name": "Xanh", "hex": "#0288d1", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/flazz-max/flazz-max-blue-desktop.webp" },
+    { "name": "Trắng Cam", "hex": "#e65100", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/flazz-max/flazz-max-orange-desktop.webp" },
+    { "name": "Đen", "hex": "#212121", "source": "https://static-cms-prod.vinfastauto.com/statics/e-scooter/updated/flazz-max/flazz-max-black-desktop.webp" }
+  ]
+}

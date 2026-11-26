@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title id="pageTitle">Chi tiết Xe máy điện VinFast | VinFast Công Nghệ Xanh</title>
+  <meta name="description" id="pageDesc" content="Giới thiệu chi tiết thiết kế, thông số kỹ thuật, công nghệ pin LFP và giá bán xe máy điện VinFast chính hãng.">
+
+  <link rel="icon" type="image/png" href="assets/img/vinfast-logo.webp">
+
+  <!-- Google Fonts: Mulish -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- VinFast Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261103_03">
+
+  <style>
+    /* Styling chuyên trang giới thiệu chi tiết xe (PDP - VinFast Auto) */
+    .pdp-breadcrumb {
+      padding: 16px 0;
+      background: #f8fafc;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 13.5px;
+      color: #64748b;
+    }
+    .pdp-breadcrumb a {
+      color: #64748b;
+    }
+    .pdp-breadcrumb a:hover {
+      color: var(--vf-primary);
+    }
+    .pdp-breadcrumb span {
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    .pdp-hero-section {
+      padding: 40px 0 60px;
+      background: radial-gradient(circle at 65% 50%, #f0f7ff 0%, #ffffff 70%);
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .pdp-hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .pdp-gallery-main {
+      text-align: center;
+      position: relative;
+      padding: 20px;
+    }
+    .pdp-main-image {
+      max-height: 420px;
+      width: auto;
+      margin: 0 auto;
+      object-fit: contain;
+      filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.12));
+      transition: transform 0.4s ease;
+    }
+    .pdp-main-image:hover {
+      transform: scale(1.04);
+    }
+
+    .pdp-info-content {
+      display: flex;
+      flex-direction: column;
+    }
+    .pdp-badge-top {
+      display: inline-block;
+      background: var(--vf-primary-light);
+      color: var(--vf-primary);
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 4px 14px;
+      border-radius: 20px;
+      width: fit-content;
+      margin-bottom: 10px;
+    }
+    .pdp-bike-title {
+      font-size: 36px;
+      font-weight: 900;
+      color: #0f172a;
+      line-height: 1.2;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+    .pdp-bike-slogan {
+      font-size: 16px;
+      color: #64748b;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    .pdp-price-wrap {
+      background: #f8fafc;
+      padding: 18px 22px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 24px;
+    }
+    .pdp-price-label {
+      font-size: 13px;
+      color: #64748b;
+      font-weight: 600;
+    }
+    .pdp-price-main {
+      font-size: 32px;
+      font-weight: 900;
+      color: #0f172a;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      line-height: 1.2;
+      margin-top: 4px;
+    }
+    .pdp-price-main .cur {
+      color: var(--vf-red);
+      font-size: 22px;
+    }
+    .pdp-price-note {
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 4px;
+    }
+
+    .pdp-cta-group {
+      display: flex;
+      gap: 14px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .pdp-btn-order {
+      background: linear-gradient(90deg, #1464f4 0%, #0b3fa3 100%);
+      color: #ffffff;
+      padding: 14px 32px;
+      border-radius: var(--vf-radius-full);
+      font-size: 15px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 6px 20px rgba(20, 100, 244, 0.35);
+      border: none;
+      cursor: pointer;
+      transition: var(--vf-transition);
+    }
+    .pdp-btn-order:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(20, 100, 244, 0.45);
+      color: #fff;
+    }
+    .pdp-btn-testdrive {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1.5px solid #cbd5e1;
+      padding: 14px 28px;
+      border-radius: var(--vf-radius-full);
+      font-size: 15px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      transition: var(--vf-transition);
+    }
+    .pdp-btn-testdrive:hover {
+      border-color: var(--vf-primary);
+      color: var(--vf-primary);
+    }
+
+    /* 4 Thẻ thông số cốt lõi */
+    .pdp-highlights-bar {
+      padding: 40px 0;
+      background: #ffffff;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .pdp-highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .pdp-hl-card {
+      background: #f8fafc;
+      border-radius: 14px;
+      padding: 24px 20px;
+      border: 1px solid #e2e8f0;
+      text-align: center;
+      transition: transform 0.25s ease;
+    }
+    .pdp-hl-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--vf-primary);
+      box-shadow: 0 8px 20px rgba(20, 100, 244, 0.08);
+    }
+    .pdp-hl-icon {
+      font-size: 26px;
+      color: var(--vf-primary);
+      margin-bottom: 10px;
+    }
+    .pdp-hl-num {
+      font-size: 22px;
+      font-weight: 900;
+      color: #0f172a;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+    .pdp-hl-label {
+      font-size: 12.5px;
+      color: #64748b;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    /* Section Công nghệ & Tính năng chi tiết */
+    .pdp-features-section {
+      padding: 70px 0;
+      background: var(--vf-bg-gray);
+    }
+    .pdp-section-head {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 48px;
+    }
+    .pdp-features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+    .pdp-feat-box {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #edf2f7;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+    }
+    .pdp-feat-img {
+      height: 240px;
+      width: 100%;
+      object-fit: cover;
+      background: #f1f5f9;
+    }
+    .pdp-feat-text {
+      padding: 24px;
+    }
+    .pdp-feat-text h4 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .pdp-feat-text p {
+      font-size: 14px;
+      color: #64748b;
+      line-height: 1.6;
+    }
+
+    /* Bảng thông số kỹ thuật */
+    .pdp-specs-section {
+      padding: 70px 0;
+      background: #ffffff;
+    }
+    .pdp-specs-table-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+    }
+    .pdp-specs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+    }
+    .pdp-specs-table tr {
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .pdp-specs-table tr:nth-child(even) {
+      background: #f8fafc;
+    }
+    .pdp-specs-table td {
+      padding: 14px 20px;
+    }
+    .pdp-specs-table td:first-child {
+      color: #64748b;
+      font-weight: 700;
+      width: 38%;
+    }
+    .pdp-specs-table td:last-child {
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    @media (max-width: 992px) {
+      .pdp-hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .pdp-highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pdp-features-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .pdp-bike-title {
+        font-size: 28px;
+      }
+      .pdp-highlights-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body class="vinfast-vi">
+
+  <!-- TOPBAR -->
+  <div class="vf-topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <span class="topbar-tag">Đại lý ủy quyền chính thức</span>
+        <span>Hệ thống Showroom xe máy điện VinFast Công Nghệ Xanh</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:0979982262" class="topbar-link topbar-hotline">
+          <i class="fa-solid fa-phone-volume"></i> Hotline tư vấn: 0979.982.262
+        </a>
+        <a href="index.html#section-utilities" class="topbar-link">
+          <i class="fa-solid fa-calculator"></i> Dự toán tiết kiệm
+        </a>
+        <a href="index.html#section-utilities" class="topbar-link">
+          <i class="fa-solid fa-credit-card"></i> Trả góp 0%
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER NAVBAR CHUẨN VINFAST -->
+  <header id="header" class="v3s-header">
+    <div class="container">
+      <div class="header-wrapper">
+        <a href="index.html" class="header-logo-group">
+          <img src="assets/img/vinfast-logo.webp" alt="VinFast" class="vf-logo-img">
+          <div class="logo-divider"></div>
+          <div class="dealer-badge">
+            <span class="dealer-title">CÔNG NGHỆ <span>XANH</span></span>
+            <span class="dealer-sub">Đại lý xe máy điện VinFast</span>
+          </div>
+        </a>
+
+        <ul class="mega-main-menu" id="megaMainMenu">
+          <li class="menu-item"><a href="index.html">Trang chủ</a></li>
+          <li class="menu-item"><a href="index.html#section-discover">Tất cả xe</a></li>
+          <li class="menu-item"><a href="index.html#section-bestSale">Xe bán chạy</a></li>
+          <li class="menu-item"><a href="index.html#section-utilities">Dự toán trả góp</a></li>
+          <li class="menu-item"><a href="#pdpLeadForm">Đăng ký lái thử</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button type="button" class="btn-header-buy" onclick="openPdpOrderModal()">
+            <i class="fa-solid fa-bolt"></i> ĐẶT CỌC NGAY
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB -->
+  <div class="pdp-breadcrumb">
+    <div class="container">
+      <a href="index.html">Trang chủ</a> / <a href="index.html#section-discover">Xe máy điện VinFast</a> / <span id="breadBikeName">Evo Grand II</span>
+    </div>
+  </div>
+
+  <!-- SECTION HERO SẢN PHẨM (CHI TIẾT XE) -->
+  <section class="pdp-hero-section">
+    <div class="container">
+      <div class="pdp-hero-grid">
+        <!-- Gallery ảnh xe -->
+        <div class="pdp-gallery-main">
+          <img src="assets/img/evo-grand-ii.webp" alt="VinFast" class="pdp-main-image" id="pdpMainImg">
+        </div>
+
+        <!-- Thông tin & Giá -->
+        <div class="pdp-info-content">
+          <span class="pdp-badge-top" id="pdpBadge">MỚI 2025</span>
+          <h1 class="pdp-bike-title" id="pdpTitle">Xe máy điện VinFast Evo Grand II</h1>
+          <p class="pdp-bike-slogan" id="pdpSlogan">Tinh tế hơn. Tiện lợi hơn - Dẫn đầu xu hướng di chuyển thông minh</p>
+
+          <div class="pdp-price-wrap">
+            <div class="pdp-price-label">Giá niêm yết chính hãng (Đã gồm VAT & sạc):</div>
+            <div class="pdp-price-main">
+              <span id="pdpPriceVal">25.900.000</span> <span class="cur">đ</span>
+            </div>
+            <div class="pdp-price-note">
+              <i class="fa-solid fa-gift" style="color: var(--vf-primary);"></i> Tặng gói ưu đãi đại lý lên tới <strong>6.000.000đ</strong> trong tháng này.
+            </div>
+          </div>
+
+          <p id="pdpDesc" style="font-size: 14.5px; color: #475569; line-height: 1.65; margin-bottom: 24px;">
+            Được trang bị khối pin LFP độc quyền công nghệ cao, khả năng chống nước IP67 và hệ thống định vị GPS thông minh kết nối Smartphone.
+          </p>
+
+          <div class="pdp-cta-group">
+            <button type="button" class="pdp-btn-order" onclick="openPdpOrderModal()">
+              <i class="fa-solid fa-cart-shopping"></i> ĐẶT CỌC GIỮ XE
+            </button>
+            <a href="#pdpLeadForm" class="pdp-btn-testdrive">
+              <i class="fa-solid fa-id-card"></i> ĐĂNG KÝ LÁI THỬ TẬN NHÀ
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 THẺ THÔNG SỐ CỐT LÕI (HIGHLIGHTS) -->
+  <section class="pdp-highlights-bar">
+    <div class="container">
+      <div class="pdp-highlights-grid">
+        <div class="pdp-hl-card">
+          <div class="pdp-hl-icon"><i class="fa-solid fa-road"></i></div>
+          <div class="pdp-hl-num" id="hlRange">210 km</div>
+          <div class="pdp-hl-label">Quãng đường 1 lần sạc</div>
+        </div>
+        <div class="pdp-hl-card">
+          <div class="pdp-hl-icon"><i class="fa-solid fa-gauge-high"></i></div>
+          <div class="pdp-hl-num" id="hlSpeed">70 km/h</div>
+          <div class="pdp-hl-label">Vận tốc tối đa</div>
+        </div>
+        <div class="pdp-hl-card">
+          <div class="pdp-hl-icon"><i class="fa-solid fa-battery-full"></i></div>
+          <div class="pdp-hl-num" id="hlBattery">Pin LFP</div>
+          <div class="pdp-hl-label">Bảo hành Pin 8 năm</div>
+        </div>
+        <div class="pdp-hl-card">
+          <div class="pdp-hl-icon"><i class="fa-solid fa-box-archive"></i></div>
+          <div class="pdp-hl-num" id="hlTrunk">22 Lít</div>
+          <div class="pdp-hl-label">Thể tích cốp xe</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TÍNH NĂNG & CÔNG NGHỆ VƯỢT TRỘI -->
+  <section class="pdp-features-section">
+    <div class="container">
+      <div class="pdp-section-head">
+        <span class="style-title01">ĐỈNH CAO CÔNG NGHỆ</span>
+        <h2 class="bestSale-hstitle">Tính năng vượt trội của <span id="featBikeName">Evo Grand II</span></h2>
+      </div>
+
+      <div class="pdp-features-grid">
+        <div class="pdp-feat-box">
+          <img src="assets/img/feat-display.webp" alt="Màn hình đồng hồ" class="pdp-feat-img">
+          <div class="pdp-feat-text">
+            <h4>Màn hình HMI LED Color sắc nét</h4>
+            <p>Màn hình kỹ thuật số hiển thị màu sắc sống động, độ tương phản cao, dễ dàng quan sát dung lượng pin và tốc độ ngay cả khi đi dưới nắng gắt.</p>
+          </div>
+        </div>
+
+        <div class="pdp-feat-box">
+          <img src="assets/img/feat-trunk.webp" alt="Cốp xe tiện ích" class="pdp-feat-img">
+          <div class="pdp-feat-text">
+            <h4>Khoang cốp cực đại tiện nghi</h4>
+            <p>Thiết kế vị trí đặt pin thông minh dưới sàn giúp tối ưu toàn bộ khoang cốp dưới yên, chứa thoải mái 2 mũ bảo hiểm cùng laptop học tập và vật dụng cá nhân.</p>
+          </div>
+        </div>
+
+        <div class="pdp-feat-box">
+          <img src="assets/img/feat-shock.webp" alt="Giảm xóc thủy lực" class="pdp-feat-img">
+          <div class="pdp-feat-text">
+            <h4>Hệ thống giảm xóc thủy lực kép êm ái</h4>
+            <p>Khung xe đầm chắc bằng thép chịu lực tiêu chuẩn châu Âu, kết hợp bộ giảm chấn thủy lực trước sau giúp vượt mọi ổ gà và gờ giảm tốc mượt mà.</p>
+          </div>
+        </div>
+
+        <div class="pdp-feat-box">
+          <img src="assets/img/feat-floor.webp" alt="Tiêu chuẩn chống ngập IP67" class="pdp-feat-img">
+          <div class="pdp-feat-text">
+            <h4>Tiêu chuẩn chống ngập nước IP67</h4>
+            <p>Động cơ và cụm pin có khả năng chống nước chuẩn IP67, ngâm nước sâu 0.5 mét trong 30 phút vẫn vận hành bình thường, an tâm di chuyển mùa mưa lũ.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BẢNG THÔNG SỐ KỸ THUẬT CHI TIẾT -->
+  <section class="pdp-specs-section">
+    <div class="container">
+      <div class="pdp-section-head">
+        <span class="style-title01">THÔNG SỐ KỸ THUẬT</span>
+        <h2 class="bestSale-hstitle">Bảng chi tiết thông số</h2>
+      </div>
+
+      <div class="pdp-specs-table-wrap">
+        <table class="pdp-specs-table" id="specsTable">
+          <!-- Rendered by JS -->
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM ĐĂNG KÝ TƯ VẤN & LÁI THỬ TẬN NHÀ -->
+  <section class="section-lead-common" id="pdpLeadForm">
+    <div class="container">
+      <div class="lead-box-container">
+        <div class="lead-head">
+          <h2 class="title">Đăng ký tư vấn & Lái thử</h2>
+          <p class="intro">Trải nghiệm thực tế dòng xe <strong id="leadBikeHighlight" style="color: var(--vf-primary);">Evo Grand II</strong> ngay tại nhà</p>
+        </div>
+
+        <form class="form-subscribe" onsubmit="event.preventDefault(); alert('Cảm ơn Quý khách! Đại lý VinFast Công Nghệ Xanh sẽ liên hệ trong 5 phút để xác nhận lịch lái thử và gửi báo giá ưu đãi.'); this.reset();">
+          <div class="form-label-group">
+            <label class="label">Họ và tên *</label>
+            <input type="text" required placeholder="Ví dụ: Nguyễn Văn An">
+          </div>
+          <div class="form-label-group">
+            <label class="label">Số điện thoại (Zalo) *</label>
+            <input type="tel" required placeholder="09xx xxx xxx">
+          </div>
+          <div class="form-label-group">
+            <label class="label">Địa chỉ nhận xe / Lái thử tận nhà:</label>
+            <input type="text" placeholder="Số nhà, đường, quận/huyện...">
+          </div>
+          <div class="form-label-group">
+            <label class="label">Nhu cầu của Quý khách:</label>
+            <select>
+              <option>Đăng ký lái thử xe tận nhà miễn phí</option>
+              <option>Báo giá lăn bánh & Khuyến mãi đại lý</option>
+              <option>Tư vấn hồ sơ vay trả góp 0%</option>
+              <option>Đặt cọc giữ xe giao sớm</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-submit-lead">
+            GỬI THÔNG TIN ĐẾN ĐẠI LÝ VINFAST CÔNG NGHỆ XANH
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-v3s">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+            <img src="assets/img/vinfast-logo.webp" alt="VinFast" style="height: 36px; filter: brightness(0) invert(1);">
+            <span style="font-size: 16px; font-weight: 900; color: #fff;">VINFAST CÔNG NGHỆ XANH</span>
+          </div>
+          <p style="line-height: 1.6; margin-bottom: 14px;">Đại lý phân phối xe máy điện VinFast chính hãng tại Việt Nam. Cam kết giá tốt nhất, ưu đãi đến 6 triệu đồng, dịch vụ bảo dưỡng chuẩn 3S toàn quốc.</p>
+          <p><i class="fa-solid fa-phone" style="color: var(--vf-primary);"></i> Hotline: <strong style="color: #fff;">0979.982.262</strong> (24/7)</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Dòng Xe Bán Chạy</h5>
+          <ul class="footer-links">
+            <li><a href="chi-tiet-xe.html?xe=evo-grand-ii">Evo Grand II (Mới)</a></li>
+            <li><a href="chi-tiet-xe.html?xe=verox">Vero X (02 Pin LFP)</a></li>
+            <li><a href="chi-tiet-xe.html?xe=feliz-2025">Feliz 2025 (3.000W)</a></li>
+            <li><a href="chi-tiet-xe.html?xe=evo-lite">Evo Lite (Học sinh)</a></li>
+            <li><a href="chi-tiet-xe.html?xe=evo">VinFast Evo Quốc dân</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Hỗ Trợ Khách Hàng</h5>
+          <ul class="footer-links">
+            <li><a href="index.html#section-utilities">Dự toán mua xe trả góp 0%</a></li>
+            <li><a href="index.html#section-utilities">So sánh chi phí nuôi xe</a></li>
+            <li><a href="tel:0979982262">Cứu hộ xe máy điện 24/7</a></li>
+            <li><a href="#pdpLeadForm">Đăng ký lái thử tận nhà</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Hệ Thống Showroom</h5>
+          <p>Hệ thống Showroom & Xưởng dịch vụ VinFast Công Nghệ Xanh sẵn sàng phục vụ Quý khách 7 ngày trong tuần.</p>
+          <a href="tel:0979982262" class="btn-header-buy" style="margin-top: 10px; width: fit-content;">
+            <i class="fa-solid fa-phone"></i> Gọi 0979.982.262
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2025 VinFast Công Nghệ Xanh - Đại lý ủy quyền xe máy điện VinFast.</div>
+        <div>Mãnh liệt tinh thần Việt Nam - Vì tương lai xanh</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTION BUTTONS -->
+  <div class="floating-contact-bar">
+    <a href="https://zalo.me/0979982262" target="_blank" class="btn-float-action btn-float-zalo" title="Chat Zalo đại lý">
+      Zalo
+    </a>
+    <a href="tel:0979982262" class="btn-float-action btn-float-phone" title="Gọi hotline bán hàng">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+  </div>
+
+  <!-- POPUP ĐẶT CỌC -->
+  <div class="modal-overlay" id="pdpOrderModal">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" onclick="closePdpOrderModal()" aria-label="Đóng">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-scroll-body">
+        <div style="text-align: center; margin-bottom: 24px;">
+          <span class="style-title01">ĐẠI LÝ VINFAST CÔNG NGHỆ XANH</span>
+          <h3 id="modalPdpBikeName" style="font-size: 24px; font-weight: 900; color: #0f172a; margin-top: 4px;">Đặt cọc xe</h3>
+          <p style="font-size: 14px; color: #64748b; margin-top: 4px;">
+            Giá niêm yết: <strong id="modalPdpBikePrice" style="color: var(--vf-red); font-size: 20px;">25.900.000 đ</strong>
+          </p>
+        </div>
+
+        <form class="form-subscribe" onsubmit="event.preventDefault(); alert('Cảm ơn Quý khách! Đại lý VinFast Công Nghệ Xanh đã tiếp nhận đơn đặt cọc và sẽ gọi lại trong 5 phút để hoàn tất thủ tục.'); closePdpOrderModal();">
+          <div class="form-label-group">
+            <label class="label">Họ và tên Quý khách *</label>
+            <input type="text" required placeholder="Ví dụ: Trần Văn Nam">
+          </div>
+          <div class="form-label-group">
+            <label class="label">Số điện thoại *</label>
+            <input type="tel" required placeholder="09xx xxx xxx">
+          </div>
+          <div class="form-label-group">
+            <label class="label">Màu sắc xe yêu thích:</label>
+            <select>
+              <option>Đỏ sang trọng (Red Ruby)</option>
+              <option>Trắng ngọc trai (Pearl White)</option>
+              <option>Đen nhám thể thao (Matte Black)</option>
+              <option>Xám xi măng (Cement Grey)</option>
+              <option>Xanh dương thời thượng (Ocean Blue)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-submit-lead">XÁC NHẬN ĐẶT CỌC (NHẬN ƯU ĐÃI 6 TRIỆU)</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT XỬ LÝ TRANG CHI TIẾT XE -->
+  <script src="js/products.js"></script>
+  <script>
+    function formatVND(amount) {
+      return new Intl.NumberFormat("vi-VN").format(amount) + " đ";
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const bikeId = urlParams.get("xe") || "evo-grand-ii";
+
+      let bike = VINFAST_PRODUCTS.find(p => p.id === bikeId);
+      if (!bike) bike = VINFAST_PRODUCTS[0]; // Mặc định xe đầu tiên
+
+      // Gắn dữ liệu vào trang
+      document.getElementById("pageTitle").textContent = `${bike.name} - Giá bán & Thông số chi tiết | VinFast Công Nghệ Xanh`;
+      document.getElementById("breadBikeName").textContent = bike.name;
+      document.getElementById("pdpTitle").textContent = bike.name;
+      document.getElementById("pdpSlogan").textContent = `${bike.tag} - ${bike.categoryName}`;
+      document.getElementById("pdpBadge").textContent = bike.badge;
+      document.getElementById("pdpPriceVal").textContent = new Intl.NumberFormat("vi-VN").format(bike.price);
+      document.getElementById("pdpDesc").textContent = bike.desc;
+      document.getElementById("pdpMainImg").src = bike.image;
+      document.getElementById("featBikeName").textContent = bike.name;
+      document.getElementById("leadBikeHighlight").textContent = bike.name;
+
+      // 4 chỉ số nổi bật
+      document.getElementById("hlRange").textContent = bike.range;
+      document.getElementById("hlSpeed").textContent = bike.maxSpeed.split(" ")[0] + " km/h";
+      document.getElementById("hlBattery").textContent = bike.battery.split(" ")[0] + " " + (bike.battery.split(" ")[1] || "");
+      document.getElementById("hlTrunk").textContent = bike.trunk;
+
+      // Popup
+      document.getElementById("modalPdpBikeName").textContent = bike.name;
+      document.getElementById("modalPdpBikePrice").textContent = formatVND(bike.price);
+
+      // Render bảng thông số kỹ thuật chi tiết
+      const specsTable = document.getElementById("specsTable");
+      specsTable.innerHTML = `
+        <tr><td>Dòng sản phẩm:</td><td>${bike.categoryName}</td></tr>
+        <tr><td>Quãng đường 1 lần sạc:</td><td>${bike.range} (Theo điều kiện tiêu chuẩn VinFast)</td></tr>
+        <tr><td>Vận tốc tối đa:</td><td>${bike.maxSpeed}</td></tr>
+        <tr><td>Loại Pin trang bị:</td><td>${bike.battery}</td></tr>
+        <tr><td>Thời gian sạc đầy:</td><td>${bike.chargingTime}</td></tr>
+        <tr><td>Thể tích cốp xe:</td><td>${bike.trunk}</td></tr>
+        <tr><td>Tiêu chuẩn chống nước:</td><td>IP67 (Chống ngập sâu 0.5 mét trong 30 phút)</td></tr>
+        <tr><td>Hệ thống đèn:</td><td>Full LED / LED Projector siêu sáng</td></tr>
+        <tr><td>Chính sách bảo hành:</td><td>Bảo hành Pin 8 năm - Bảo hành xe 6 năm chính hãng</td></tr>
+        <tr><td>Chính sách ưu đãi:</td><td>Tặng gói ưu đãi tiền mặt đến 6.000.000đ tại VinFast Công Nghệ Xanh</td></tr>
+      `;
+    });
+
+    function openPdpOrderModal() {
+      document.getElementById("pdpOrderModal").classList.add("active");
+    }
+    function closePdpOrderModal() {
+      document.getElementById("pdpOrderModal").classList.remove("active");
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+{
+  "kinet": [
+    {
+      "hex": "#b71c1c",
+      "name": "Đỏ Đen",
+      "imageUrl": "/img/colors/kinet-do-den.webp"
+    },
+    {
+      "hex": "#37474f",
+      "name": "Xám Xi Măng",
+      "imageUrl": "/img/colors/kinet-xam-xi-mang.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Ngọc Trai",
+      "imageUrl": "/img/colors/kinet-trang-ngoc-trai.webp"
+    },
+    {
+      "hex": "#000000",
+      "name": "Đen Bóng",
+      "imageUrl": "/img/colors/kinet-den-bong.webp"
+    },
+    {
+      "hex": "#6d4c41",
+      "name": "Nâu Ánh Kim",
+      "imageUrl": "/img/colors/kinet-nau-anh-kim.webp"
+    }
+  ],
+  "viper": [
+    {
+      "hex": "#b71c1c",
+      "name": "Đỏ Tươi",
+      "imageUrl": "/img/colors/viper-do-tuoi.webp"
+    },
+    {
+      "hex": "#37474f",
+      "name": "Xám",
+      "imageUrl": "/img/colors/viper-xam.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Ngọc Trai",
+      "imageUrl": "/img/colors/viper-trang-ngoc-trai.webp"
+    },
+    {
+      "hex": "#000000",
+      "name": "Đen Bóng",
+      "imageUrl": "/img/colors/viper-den-bong.webp"
+    }
+  ],
+  "verox": [
+    {
+      "hex": "#6b7c3a",
+      "name": "Xanh Oliu",
+      "imageUrl": "/img/colors/verox-xanh-oliu.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Ngọc Trai",
+      "imageUrl": "/img/colors/verox-trang-ngoc-trai.webp"
+    },
+    {
+      "hex": "#3d5c3a",
+      "name": "Xanh Rêu",
+      "imageUrl": "/img/colors/verox-xanh-reu.webp"
+    },
+    {
+      "hex": "#212121",
+      "name": "Đen nhám",
+      "imageUrl": "/img/colors/verox-den-nham.webp"
+    }
+  ],
+  "kyo": [
+    {
+      "hex": "#b71c1c",
+      "name": "Đỏ",
+      "imageUrl": "/img/colors/kyo-do.webp"
+    },
+    {
+      "hex": "#6b7c3a",
+      "name": "Xanh Oliu",
+      "imageUrl": "/img/colors/kyo-xanh-oliu.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Ngọc Trai",
+      "imageUrl": "/img/colors/kyo-trang-ngoc-trai.webp"
+    },
+    {
+      "hex": "#000000",
+      "name": "Đen Bóng",
+      "imageUrl": "/img/colors/kyo-den-bong.webp"
+    },
+    {
+      "hex": "#6d4c41",
+      "name": "Nâu Ánh Kim",
+      "imageUrl": "/img/colors/kyo-nau-anh-kim.webp"
+    }
+  ],
+  "feliz-ii": [
+    {
+      "hex": "#b71c1c",
+      "name": "Đỏ tươi",
+      "imageUrl": "/img/colors/feliz-ii-do-tuoi.webp"
+    },
+    {
+      "hex": "#6b7c3a",
+      "name": "Xanh Oliu",
+      "imageUrl": "/img/colors/feliz-ii-xanh-oliu.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Ngọc Trai",
+      "imageUrl": "/img/colors/feliz-ii-trang-ngoc-trai.webp"
+    },
+    {
+      "hex": "#000000",
+      "name": "Đen Bóng",
+      "imageUrl": "/img/colors/feliz-ii-den-bong.webp"
+    }
+  ],
+  "evo-grand-ii": [
+    {
+      "hex": "#b71c1c",
+      "name": "Đỏ tươi",
+      "imageUrl": "/img/colors/evo-grand-ii-do-tuoi.webp"
+    },
+    {
+      "hex": "#3d5c3a",
+      "name": "Xanh Rêu",
+      "imageUrl": "/img/colors/evo-grand-ii-xanh-reu.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Ngọc Trai",
+      "imageUrl": "/img/colors/evo-grand-ii-trang-ngoc-trai.webp"
+    }
+  ],
+  "amio": [
+    {
+      "hex": "#b71c1c",
+      "name": "Đỏ tươi",
+      "imageUrl": "/img/colors/amio-do-tuoi.webp"
+    },
+    {
+      "hex": "#26a69a",
+      "name": "Xanh Ngọc",
+      "imageUrl": "/img/colors/amio-xanh-ngoc.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Ngọc Trai",
+      "imageUrl": "/img/colors/amio-trang-ngoc-trai.webp"
+    },
+    {
+      "hex": "#000000",
+      "name": "Đen bóng",
+      "imageUrl": "/img/colors/amio-den-bong.webp"
+    },
+    {
+      "hex": "#37474f",
+      "name": "Xám",
+      "imageUrl": "/img/colors/amio-xam.webp"
+    }
+  ],
+  "amio-s": [
+    {
+      "hex": "#b71c1c",
+      "name": "Đỏ Tươi",
+      "imageUrl": "/img/colors/amio-s-do-tuoi.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Ngọc Trai",
+      "imageUrl": "/img/colors/amio-s-trang-ngoc-trai.webp"
+    },
+    {
+      "hex": "#26a69a",
+      "name": "Xanh Ngọc",
+      "imageUrl": "/img/colors/amio-s-xanh-ngoc.webp"
+    },
+    {
+      "hex": "#000000",
+      "name": "Đen bóng",
+      "imageUrl": "/img/colors/amio-s-den-bong.webp"
+    },
+    {
+      "hex": "#37474f",
+      "name": "Xám Xi Măng",
+      "imageUrl": "/img/colors/amio-s-xam-xi-mang.webp"
+    }
+  ],
+  "amio-s2": [
+    {
+      "hex": "#b71c1c",
+      "name": "Đỏ Tươi",
+      "imageUrl": "/img/colors/amio-s2-do-tuoi.webp"
+    },
+    {
+      "hex": "#26a69a",
+      "name": "Xanh Ngọc",
+      "imageUrl": "/img/colors/amio-s2-xanh-ngoc.webp"
+    },
+    {
+      "hex": "#f5f5f5",
+      "name": "Trắng Đen",
+      "imageUrl": "/img/colors/amio-s2-trang-den.webp"
+    },
+    {
+      "hex": "#000000",
+      "name": "Đen bóng",
+      "imageUrl": "/img/colors/amio-s2-den-bong.webp"
+    },
+    {
+      "hex": "#ad1457",
+      "name": "Trắng Tím",
+      "imageUrl": "/img/colors/amio-s2-trang-tim.webp"
+    }
+  ],
+  "flazz-max": [
+    {
+      "hex": "#0288d1",
+      "name": "Xanh",
+      "imageUrl": "/img/colors/flazz-max-xanh.webp"
+    },
+    {
+      "hex": "#e65100",
+      "name": "Trắng Cam",
+      "imageUrl": "/img/colors/flazz-max-trang-cam.webp"
+    },
+    {
+      "hex": "#212121",
+      "name": "Đen",
+      "imageUrl": "/img/colors/flazz-max-den.webp"
+    }
+  ]
+}
